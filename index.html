@@ -3,27 +3,70 @@
 <head>
   <meta charset="UTF-8">
   <title>Edmond Li - Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <!-- Header -->
   <header>
-    <h1>Hi, I'm Edmond 👋</h1>
-    <p>Robotics + Software Engineer | Georgia Tech</p>
+    <h1 class="animate">Hi, I'm Edmond 👋</h1>
+    <p class="tagline">Robotics & Software Engineer | Georgia Tech</p>
   </header>
 
-  <section>
-    <h2>Projects</h2>
-    <ul>
-      <li><a href="https://github.com/yourrepo1">CAN Bus Decoder</a></li>
-      <li><a href="https://github.com/yourrepo2">ROS2 Object Tracking</a></li>
-      <li><a href="https://github.com/yourrepo3">Biometric Confidence Metric</a></li>
-    </ul>
+  <!-- About Section -->
+  <section id="about" class="fade-in">
+    <h2>About Me</h2>
+    <p>
+      I’m a robotics and software engineer passionate about building intelligent systems,
+      scalable simulations, and innovative user experiences. This portfolio highlights
+      my work in robotics, embedded systems, and applied AI.
+    </p>
   </section>
 
+  <!-- Projects Section -->
+  <section id="projects" class="fade-in">
+    <h2>Projects</h2>
+    <div class="projects-grid">
+
+      <div class="project-card">
+        <h3>CAN Bus Decoder</h3>
+        <p>Python tool to decrypt and analyze 100+ vehicle signals, reducing debugging time by 70%.</p>
+        <a href="https://github.com/yourrepo1" target="_blank">View Project →</a>
+      </div>
+
+      <div class="project-card">
+        <h3>ROS2 Object Tracking</h3>
+        <p>ROS2 system integrating camera & LIDAR for real-time object detection and pursuit.</p>
+        <a href="https://github.com/yourrepo2" target="_blank">View Project →</a>
+      </div>
+
+      <div class="project-card">
+        <h3>Biometric Confidence Metric</h3>
+        <p>Algorithm combining heart rate, gaze, and task performance to measure driver trust.</p>
+        <a href="https://github.com/yourrepo3" target="_blank">View Project →</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="fade-in">
+    <h2>Contact</h2>
+    <p>📧 <a href="mailto:youremail@gmail.com">youremail@gmail.com</a></p>
+    <p>
+      <a href="https://linkedin.com/in/yourlinkedin" target="_blank">LinkedIn</a> |
+      <a href="https://github.com/Edmond51" target="_blank">GitHub</a>
+    </p>
+  </section>
+
+  <!-- Footer -->
   <footer>
-    <p>📧 <a href="mailto:youremail@gmail.com">youremail@gmail.com</a> | 
-       <a href="https://linkedin.com/in/yourlinkedin">LinkedIn</a> | 
-       <a href="https://github.com/yourusername">GitHub</a></p>
+    <p>© 2025 Edmond Li</p>
   </footer>
 </body>
 </html>
